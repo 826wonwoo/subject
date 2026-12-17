@@ -18,6 +18,12 @@ Open [http://localhost:3000](http://localhost:3000) with your browser to see the
 
 You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
 
+## 관리자 페이지
+
+- `.env.local`에 `ADMIN_PASSWORD`를 설정합니다.
+- 밸런스 주제 테이블을 한 번 생성하려면 `npm run db:push`를 실행합니다.
+- 개발 서버에서 `/admin`으로 접속해 관리자 비밀번호로 로그인합니다.
+
 This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
 
 ## Learn More
