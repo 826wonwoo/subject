@@ -154,9 +154,6 @@ export default function HomePage() {
                       <span className={`rounded-full border px-2 py-0.5 text-[11px] font-bold ${theme.badge}`}>
                         {topic.type}
                       </span>
-                      <span className="text-[11px] font-semibold text-slate-400">
-                        {topic.participants}명 참여 중
-                      </span>
                     </div>
                     <p className="mt-2 text-xs font-bold text-slate-800 sm:text-sm">
                       {topic.title}
